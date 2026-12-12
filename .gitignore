@@ -1,0 +1,22 @@
+# Model Weights & Checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Datasets
+Dataset/
+data/
+kitti/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
