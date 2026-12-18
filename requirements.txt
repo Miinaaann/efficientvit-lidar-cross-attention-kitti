@@ -1,4 +1,4 @@
-# Requirements for EfficientViT + Cross Attention LiDAR (Tugas 5)
+# Requirements for EfficientViT-M0 + LiDAR Cross-Attention
 torch>=2.0.0
 torchvision>=0.15.0
 timm>=1.0.0
